@@ -1,0 +1,17 @@
+[
+  {
+    "id": "1",
+    "title": "React Router Basics",
+    "content": "Learn the basics of React Router..."
+  },
+  {
+    "id": "2",
+    "title": "Fetching Data in React",
+    "content": "How to fetch data using useEffect..."
+  },
+  {
+    "id": "3",
+    "title": "Vite vs Webpack",
+    "content": "Comparison between Vite and Webpack..."
+  }
+]
