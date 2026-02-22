@@ -1,17 +1,72 @@
 [
   {
     "id": "1",
-    "title": "React Router Basics",
-    "content": "Learn the basics of React Router..."
+    "title": "Getting Started with React Router",
+    "author": "John Doe",
+    "date": "2024-07-01",
+    "content": "React Router is a standard library for routing in React. It enables the navigation among views of various components in a React Application, allows changing the browser URL, and keeps the UI in sync with the URL. This guide will walk you through the basics of setting up React Router in your project."
   },
   {
     "id": "2",
-    "title": "Fetching Data in React",
-    "content": "How to fetch data using useEffect..."
+    "title": "A Deep Dive into React Hooks",
+    "author": "Jane Smith",
+    "date": "2024-07-05",
+    "content": "Hooks are a new addition in React 16.8. They let you use state and other React features without writing a class. This post will explore some of the most commonly used hooks like useState, useEffect, and useContext, and how they can make your code cleaner and more readable."
   },
   {
     "id": "3",
-    "title": "Vite vs Webpack",
-    "content": "Comparison between Vite and Webpack..."
+    "title": "State Management in React: Redux vs. Context API",
+    "author": "Peter Jones",
+    "date": "2024-07-10",
+    "content": "Managing state in a large React application can be challenging. This article compares two popular state management solutions: Redux and the built-in React Context API. We'll look at the pros and cons of each and help you decide which one is right for your next project."
+  },
+  {
+    "id": "4",
+    "title": "Optimizing Performance in React Apps",
+    "author": "Chris Wilson",
+    "date": "2024-07-15",
+    "content": "As your React application grows, performance can become a concern. This post covers several techniques for optimizing your React app, including code-splitting, lazy loading components, and using memoization with React.memo and useMemo."
+  },
+  {
+    "id": "5",
+    "title": "Building a REST API with Node.js and Express",
+    "author": "Sarah Miller",
+    "date": "2024-07-20",
+    "content": "A REST API is the backbone of many modern web applications. This tutorial will guide you through the process of building a simple and robust REST API using Node.js and the Express framework, covering everything from setting up your server to defining your API endpoints."
+  },
+  {
+    "id": "6",
+    "title": "The Rise of TypeScript in Front-End Development",
+    "author": "Michael Brown",
+    "date": "2024-07-25",
+    "content": "TypeScript, a typed superset of JavaScript, has been gaining immense popularity in the front-end community. This article discusses the benefits of using TypeScript, such as improved code quality and developer experience, and how to get started with it in your projects."
+  },
+  {
+    "id": "7",
+    "title": "Modern CSS with Flexbox and Grid",
+    "author": "Emily Davis",
+    "date": "2024-08-01",
+    "content": "CSS has evolved significantly over the years. This guide provides a comprehensive overview of two of the most powerful layout tools in modern CSS: Flexbox and Grid. Learn how to create complex and responsive layouts with ease."
+  },
+  {
+    "id": "8",
+    "title": "Testing React Components with Jest and React Testing Library",
+    "author": "David Garcia",
+    "date": "2024-08-05",
+    "content": "Testing is a crucial part of the software development lifecycle. This tutorial will show you how to write effective tests for your React components using Jest, a popular JavaScript testing framework, and React Testing Library, which encourages best practices for testing UI components."
+  },
+  {
+    "id": "9",
+    "title": "GraphQL vs. REST: Which is Right for You?",
+    "author": "Jessica Martinez",
+    "date": "2024-08-10",
+    "content": "GraphQL and REST are two different approaches to building and consuming APIs. This article compares the two, highlighting their respective strengths and weaknesses, to help you make an informed decision on which API architecture best suits your application's needs."
+  },
+  {
+    "id": "10",
+    "title": "Deploying a React App with Vercel",
+    "author": "Kevin Lee",
+    "date": "2024-08-15",
+    "content": "Vercel is a platform for front-end frameworks and static sites, built to integrate with your headless content, commerce, or database. This guide provides a step-by-step walkthrough of how to easily deploy your React application to Vercel and share it with the world."
   }
 ]
